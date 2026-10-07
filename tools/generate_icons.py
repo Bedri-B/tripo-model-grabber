@@ -83,6 +83,8 @@ def main():
     master = draw_glyph(master, SIZE)
 
     import os
+import utils.transport
+import utils.session
     out_dir = os.path.join(os.path.dirname(__file__), "..", "icons")
     os.makedirs(out_dir, exist_ok=True)
 
